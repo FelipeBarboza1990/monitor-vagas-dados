@@ -1,0 +1,20 @@
+[project]
+name = "monitor-vagas-dados"
+version = "1.0.0"
+description = "Coleta diária de vagas públicas de dados no portal da Gupy, com histórico em SQLite e análise das habilidades pedidas."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib==3.11.2",
+    "pandas==3.1.2",
+    "requests==2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

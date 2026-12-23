@@ -1,0 +1,48 @@
+name: Coleta diária
+
+on:
+  schedule:
+    # O cron do GitHub Actions usa UTC. 11:00 UTC = 08:00 em Brasília (UTC-3), todos os dias.
+    - cron: "0 11 * * *"
+  workflow_dispatch: # permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: write # necessário para o commit dos dados atualizados
+
+concurrency:
+  group: coleta-diaria
+  cancel-in-progress: false
+
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v7
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Rodar os testes
+        run: pytest
+
+      - name: Coletar vagas e gerar relatório
+        run: python -m src.main
+
+      - name: Commit do banco, dos gráficos e do relatório (só se houver mudança)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/ reports/
+          if git diff --cached --quiet; then
+            echo "Nenhuma mudança nos dados."
+          else
+            git commit -m "Coleta automática de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+            git push
+          fi
