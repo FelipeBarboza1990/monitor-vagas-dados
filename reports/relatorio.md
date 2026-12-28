@@ -1,11 +1,11 @@
 # Relatório de vagas de dados (Gupy)
 
-Gerado em 27/12/2026. Coletas de 23/12/2026 a 27/12/2026.
+Gerado em 28/12/2026. Coletas de 23/12/2026 a 28/12/2026.
 
-- Vagas distintas no banco: 262, de 169 páginas de carreira (empresas)
-- Vagas da área de dados analisadas (sem DBA/banco de dados): 253
-- Dessas, ainda abertas na última coleta: 239
-- Vagas júnior: 20
+- Vagas distintas no banco: 273, de 177 páginas de carreira (empresas)
+- Vagas da área de dados analisadas (sem DBA/banco de dados): 264
+- Dessas, ainda abertas na última coleta: 241
+- Vagas júnior: 23
 
 ## Habilidades nas vagas júnior
 
@@ -13,21 +13,21 @@ Gerado em 27/12/2026. Coletas de 23/12/2026 a 27/12/2026.
 
 | Habilidade | Vagas júnior | % júnior | Todas as vagas | % todas |
 |---|---|---|---|---|
-| SQL | 17 | 85,0% | 192 | 75,9% |
-| Python | 15 | 75,0% | 158 | 62,5% |
-| Power BI | 14 | 70,0% | 129 | 51,0% |
-| ETL | 8 | 40,0% | 77 | 30,4% |
-| Estatística | 8 | 40,0% | 113 | 44,7% |
-| Excel | 6 | 30,0% | 66 | 26,1% |
-| Machine Learning | 6 | 30,0% | 62 | 24,5% |
-| Git | 5 | 25,0% | 63 | 24,9% |
-| Pandas | 5 | 25,0% | 30 | 11,9% |
-| GCP | 4 | 20,0% | 52 | 20,6% |
-| Looker | 3 | 15,0% | 19 | 7,5% |
-| Tableau | 3 | 15,0% | 26 | 10,3% |
-| Airflow | 2 | 10,0% | 25 | 9,9% |
-| Azure | 2 | 10,0% | 62 | 24,5% |
-| Databricks | 2 | 10,0% | 68 | 26,9% |
+| SQL | 19 | 82,6% | 199 | 75,4% |
+| Python | 17 | 73,9% | 164 | 62,1% |
+| Power BI | 15 | 65,2% | 134 | 50,8% |
+| ETL | 10 | 43,5% | 79 | 29,9% |
+| Estatística | 8 | 34,8% | 118 | 44,7% |
+| Git | 7 | 30,4% | 66 | 25,0% |
+| Excel | 6 | 26,1% | 69 | 26,1% |
+| Machine Learning | 6 | 26,1% | 64 | 24,2% |
+| GCP | 5 | 21,7% | 53 | 20,1% |
+| Pandas | 5 | 21,7% | 31 | 11,7% |
+| AWS | 3 | 13,0% | 57 | 21,6% |
+| Airflow | 3 | 13,0% | 26 | 9,8% |
+| Azure | 3 | 13,0% | 64 | 24,2% |
+| Docker | 3 | 13,0% | 12 | 4,5% |
+| Looker | 3 | 13,0% | 20 | 7,6% |
 
 ## Vagas por cargo e nível
 
@@ -35,13 +35,13 @@ Gerado em 27/12/2026. Coletas de 23/12/2026 a 27/12/2026.
 
 | Cargo | Estágio | Júnior | Pleno | Sênior | Especialista/liderança | Não informado | Total |
 |---|---|---|---|---|---|---|---|
-| Análise de dados | 0 | 8 | 31 | 45 | 0 | 40 | 124 |
-| Engenharia de dados | 3 | 6 | 10 | 20 | 0 | 19 | 58 |
-| Ciência de dados | 0 | 2 | 10 | 17 | 3 | 8 | 40 |
-| BI | 2 | 4 | 5 | 8 | 0 | 9 | 28 |
+| Análise de dados | 0 | 9 | 35 | 46 | 0 | 40 | 130 |
+| Engenharia de dados | 3 | 8 | 10 | 20 | 0 | 19 | 60 |
+| Ciência de dados | 0 | 2 | 11 | 17 | 4 | 8 | 42 |
+| BI | 3 | 4 | 5 | 8 | 0 | 9 | 29 |
 | Desenvolvimento Python | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
 
-Por nível: Sênior 90 (35,6%), Não informado 79 (31,2%), Pleno 56 (22,1%), Júnior 20 (7,9%), Estágio 5 (2,0%), Especialista/liderança 3 (1,2%).
+Por nível: Sênior 91 (34,5%), Não informado 79 (29,9%), Pleno 61 (23,1%), Júnior 23 (8,7%), Estágio 6 (2,3%), Especialista/liderança 4 (1,5%).
 
 ## Modelo de trabalho
 
@@ -49,12 +49,12 @@ Por nível: Sênior 90 (35,6%), Não informado 79 (31,2%), Pleno 56 (22,1%), Jú
 
 | Modelo | Vagas | % |
 |---|---|---|
-| Híbrido | 120 | 47,4% |
-| Presencial | 85 | 33,6% |
-| Remoto | 47 | 18,6% |
+| Híbrido | 125 | 47,3% |
+| Presencial | 90 | 34,1% |
+| Remoto | 48 | 18,2% |
 | Não informado | 1 | 0,4% |
 
-Vagas júnior por modelo: Híbrido (12), Presencial (7), Remoto (1).
+Vagas júnior por modelo: Híbrido (13), Presencial (8), Remoto (2).
 
 ## Cidades e o estado do RJ
 
@@ -62,17 +62,17 @@ Vagas júnior por modelo: Híbrido (12), Presencial (7), Remoto (1).
 
 | Cidade | Vagas | % das vagas com cidade |
 |---|---|---|
-| São Paulo/SP | 93 | 44,5% |
-| Rio de Janeiro/RJ | 21 | 10,0% |
-| Belo Horizonte/MG | 13 | 6,2% |
-| Porto Alegre/RS | 11 | 5,3% |
-| Campinas/SP | 7 | 3,3% |
-| Barueri/SP | 6 | 2,9% |
-| Curitiba/PR | 6 | 2,9% |
-| Fortaleza/CE | 5 | 2,4% |
+| São Paulo/SP | 99 | 45,2% |
+| Rio de Janeiro/RJ | 21 | 9,6% |
+| Belo Horizonte/MG | 13 | 5,9% |
+| Porto Alegre/RS | 11 | 5,0% |
+| Campinas/SP | 7 | 3,2% |
+| Barueri/SP | 6 | 2,7% |
+| Curitiba/PR | 6 | 2,7% |
+| Fortaleza/CE | 5 | 2,3% |
 | Recife/PE | 3 | 1,4% |
 | Taboão da Serra/SP | 3 | 1,4% |
 
-Estado do RJ: 22 de 209 vagas com estado informado (10,5%), 2º estado no ranking. Cidades: Rio de Janeiro (21), Campos dos Goytacazes (1). Modelo: Híbrido (13), Presencial (9).
+Estado do RJ: 22 de 219 vagas com estado informado (10,0%), 2º estado no ranking. Cidades: Rio de Janeiro (21), Campos dos Goytacazes (1). Modelo: Híbrido (13), Presencial (9).
 
 Fonte: busca pública de vagas do portal da Gupy (portal.gupy.io). Cargo, nível e habilidades são classificados por regex sobre o título e a descrição (ver `src/classificacao.py`).
