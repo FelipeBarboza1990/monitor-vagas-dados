@@ -1,5 +1,7 @@
 # Monitor de Vagas de Dados (Gupy)
 
+[![Testes](https://github.com/FelipeBarboza1990/monitor-vagas-dados/actions/workflows/tests.yml/badge.svg)](https://github.com/FelipeBarboza1990/monitor-vagas-dados/actions/workflows/tests.yml)
+
 Coleta automática e diária de vagas públicas de dados (analista de dados, BI, engenharia e ciência de dados, desenvolvimento Python) no portal de vagas da Gupy. As vagas ficam em um banco SQLite incremental, sem duplicar pelo id da vaga, e um dicionário de expressões regulares mede quais habilidades as empresas pedem, com foco nas vagas júnior.
 
 [![Coleta diária](https://github.com/FelipeBarboza1990/monitor-vagas-dados/actions/workflows/coleta_diaria.yml/badge.svg)](https://github.com/FelipeBarboza1990/monitor-vagas-dados/actions/workflows/coleta_diaria.yml)
