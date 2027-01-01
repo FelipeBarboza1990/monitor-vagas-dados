@@ -1,10 +1,10 @@
 # Relatório de vagas de dados (Gupy)
 
-Gerado em 31/12/2026. Coletas de 23/12/2026 a 31/12/2026.
+Gerado em 01/01/2027. Coletas de 23/12/2026 a 01/01/2027.
 
 - Vagas distintas no banco: 291, de 188 páginas de carreira (empresas)
 - Vagas da área de dados analisadas (sem DBA/banco de dados): 282
-- Dessas, ainda abertas na última coleta: 249
+- Dessas, ainda abertas na última coleta: 234
 - Vagas júnior: 25
 
 ## Habilidades nas vagas júnior
